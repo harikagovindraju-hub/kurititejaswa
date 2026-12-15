@@ -1,0 +1,103 @@
+{
+  "mode": "full",
+  "student": {
+    "name": "Harika G",
+    "usn": "1B24AI070",
+    "semester": "5th Semester",
+    "section": "B",
+    "branch": "Artificial Intelligence and Machine Learning",
+    "subject": "Deep Learning Laboratory"
+  },
+  "device": "cpu",
+  "experiment_status": [
+    {
+      "program": "01 neuron/activations/derivatives/gradient flow",
+      "status": "PASS"
+    },
+    {
+      "program": "02 perceptron/XOR/backprop/gradient check/initialization",
+      "status": "PASS"
+    },
+    {
+      "program": "03 Fashion-MNIST NumPy MLP",
+      "status": "PASS"
+    },
+    {
+      "program": "04 gradient descent/optimizer/schedule comparisons",
+      "status": "PASS"
+    },
+    {
+      "program": "05 regularization/overfitting ablations",
+      "status": "PASS"
+    },
+    {
+      "program": "06 plain versus residual MLP",
+      "status": "PASS"
+    },
+    {
+      "program": "07-10 executed notebooks",
+      "status": "PASS"
+    }
+  ],
+  "experiment_summaries": [
+    {
+      "experiment": 1,
+      "mode": "full",
+      "demonstrations": {
+        "sigmoid_derivative_at_8": 0.00033523767075636815,
+        "relu_derivative_at_minus_2": 0.0,
+        "leaky_relu_derivative_at_minus_2": 0.01,
+        "neuron_output": 0.09966799462495582
+      }
+    },
+    {
+      "experiment": 2,
+      "mode": "full",
+      "gradient_check": {
+        "relative_error": 2.90706820887782e-10,
+        "epsilon": 1e-05
+      },
+      "xor_mlp": {
+        "accuracy": 1.0,
+        "predictions": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "epochs": 4000
+      },
+      "fashion_numpy": {
+        "train_samples": 10000,
+        "validation_samples": 2000,
+        "test_samples": 2000,
+        "test_accuracy": 0.7075,
+        "epochs": 12,
+        "dataset": "Fashion-MNIST via torchvision.datasets.FashionMNIST"
+      }
+    },
+    {
+      "experiment": 3,
+      "mode": "full",
+      "config": {
+        "device": "cpu",
+        "train": 10000,
+        "validation": 2000,
+        "test": 2000,
+        "epochs": 10,
+        "mode": "full"
+      }
+    },
+    {
+      "experiment": 4,
+      "mode": "full",
+      "device": "cpu"
+    },
+    {
+      "experiment": 5,
+      "mode": "full",
+      "device": "cpu"
+    }
+  ],
+  "findings": "See docs/REPORT.md; findings and rankings are computed from this run's saved measurements."
+}

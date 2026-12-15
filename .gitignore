@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+data/
+datasets/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.log
+.DS_Store
+Thumbs.db

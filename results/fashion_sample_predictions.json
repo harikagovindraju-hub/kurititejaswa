@@ -1,0 +1,66 @@
+[
+  {
+    "actual": "Coat",
+    "predicted": "Shirt"
+  },
+  {
+    "actual": "Ankle boot",
+    "predicted": "Ankle boot"
+  },
+  {
+    "actual": "Coat",
+    "predicted": "Coat"
+  },
+  {
+    "actual": "Coat",
+    "predicted": "Shirt"
+  },
+  {
+    "actual": "Ankle boot",
+    "predicted": "Ankle boot"
+  },
+  {
+    "actual": "T-shirt/top",
+    "predicted": "T-shirt/top"
+  },
+  {
+    "actual": "Trouser",
+    "predicted": "Trouser"
+  },
+  {
+    "actual": "Trouser",
+    "predicted": "Trouser"
+  },
+  {
+    "actual": "Sandal",
+    "predicted": "Sandal"
+  },
+  {
+    "actual": "Coat",
+    "predicted": "Pullover"
+  },
+  {
+    "actual": "Coat",
+    "predicted": "Shirt"
+  },
+  {
+    "actual": "Ankle boot",
+    "predicted": "Ankle boot"
+  },
+  {
+    "actual": "Dress",
+    "predicted": "Dress"
+  },
+  {
+    "actual": "T-shirt/top",
+    "predicted": "T-shirt/top"
+  },
+  {
+    "actual": "Sandal",
+    "predicted": "Sandal"
+  },
+  {
+    "actual": "Ankle boot",
+    "predicted": "Ankle boot"
+  }
+]

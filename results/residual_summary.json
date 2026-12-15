@@ -1,0 +1,184 @@
+{
+  "mode": "full",
+  "device": "cpu",
+  "records": [
+    {
+      "model": "plain",
+      "parameters": 71690,
+      "train_loss": 0.4148489236831665,
+      "validation_loss": 0.4808967411518097,
+      "train_accuracy": 0.8536999821662903,
+      "validation_accuracy": 0.8314999938011169,
+      "test_loss": 0.516215980052948,
+      "test_accuracy": 0.8209999799728394,
+      "execution_seconds": 4.865919300005771
+    },
+    {
+      "model": "residual",
+      "parameters": 75850,
+      "train_loss": 0.312735915184021,
+      "validation_loss": 0.41908934712409973,
+      "train_accuracy": 0.8845000267028809,
+      "validation_accuracy": 0.859000027179718,
+      "test_loss": 0.43778833746910095,
+      "test_accuracy": 0.8479999899864197,
+      "execution_seconds": 5.260031900019385
+    }
+  ],
+  "gradient_norms": [
+    {
+      "model": "plain",
+      "parameter": "layers.1.weight",
+      "gradient_norm": 0.00961374118924141
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.1.bias",
+      "gradient_norm": 0.0005898566450923681
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.3.weight",
+      "gradient_norm": 0.002689836546778679
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.3.bias",
+      "gradient_norm": 0.0015004400629550219
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.5.weight",
+      "gradient_norm": 0.003089581150561571
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.5.bias",
+      "gradient_norm": 0.0030050084460526705
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.7.weight",
+      "gradient_norm": 0.0037728638853877783
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.7.bias",
+      "gradient_norm": 0.004959654062986374
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.9.weight",
+      "gradient_norm": 0.00662512332201004
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.9.bias",
+      "gradient_norm": 0.012279577553272247
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.11.weight",
+      "gradient_norm": 0.014333613216876984
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.11.bias",
+      "gradient_norm": 0.031122691929340363
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.13.weight",
+      "gradient_norm": 0.03337822109460831
+    },
+    {
+      "model": "plain",
+      "parameter": "layers.13.bias",
+      "gradient_norm": 0.07127952575683594
+    },
+    {
+      "model": "residual",
+      "parameter": "input.1.weight",
+      "gradient_norm": 0.9162356853485107
+    },
+    {
+      "model": "residual",
+      "parameter": "input.1.bias",
+      "gradient_norm": 0.04880368709564209
+    },
+    {
+      "model": "residual",
+      "parameter": "blocks.0.layers.0.weight",
+      "gradient_norm": 0.05015993490815163
+    },
+    {
+      "model": "residual",
+      "parameter": "blocks.0.layers.0.bias",
+      "gradient_norm": 0.023854084312915802
+    },
+    {
+      "model": "residual",
+      "parameter": "blocks.0.layers.2.weight",
+      "gradient_norm": 0.05942806974053383
+    },
+    {
+      "model": "residual",
+      "parameter": "blocks.0.layers.2.bias",
+      "gradient_norm": 0.047202471643686295
+    },
+    {
+      "model": "residual",
+      "parameter": "blocks.1.layers.0.weight",
+      "gradient_norm": 0.06115411967039108
+    },
+    {
+      "model": "residual",
+      "parameter": "blocks.1.layers.0.bias",
+      "gradient_norm": 0.024339567869901657
+    },
+    {
+      "model": "residual",
+      "parameter": "blocks.1.layers.2.weight",
+      "gradient_norm": 0.05275769159197807
+    },
+    {
+      "model": "residual",
+      "parameter": "blocks.1.layers.2.bias",
+      "gradient_norm": 0.046602409332990646
+    },
+    {
+      "model": "residual",
+      "parameter": "blocks.2.layers.0.weight",
+      "gradient_norm": 0.06969652324914932
+    },
+    {
+      "model": "residual",
+      "parameter": "blocks.2.layers.0.bias",
+      "gradient_norm": 0.026918647810816765
+    },
+    {
+      "model": "residual",
+      "parameter": "blocks.2.layers.2.weight",
+      "gradient_norm": 0.05811659246683121
+    },
+    {
+      "model": "residual",
+      "parameter": "blocks.2.layers.2.bias",
+      "gradient_norm": 0.046574272215366364
+    },
+    {
+      "model": "residual",
+      "parameter": "output.weight",
+      "gradient_norm": 0.2466621994972229
+    },
+    {
+      "model": "residual",
+      "parameter": "output.bias",
+      "gradient_norm": 0.07842586189508438
+    }
+  ],
+  "train_count": 10000,
+  "validation_count": 2000,
+  "test_count": 2000,
+  "epochs": 12
+}

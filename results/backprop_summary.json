@@ -1,0 +1,95 @@
+{
+  "mode": "full",
+  "gradient_check": {
+    "relative_error": 2.90706820887782e-10,
+    "epsilon": 1e-05
+  },
+  "perceptron": {
+    "AND": {
+      "predictions": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 1.0,
+      "weights": [
+        0.2,
+        0.1
+      ],
+      "bias": -0.20000000000000004
+    },
+    "OR": {
+      "predictions": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 1.0,
+      "weights": [
+        0.1,
+        0.1
+      ],
+      "bias": -0.1
+    },
+    "XOR": {
+      "predictions": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "accuracy": 0.5,
+      "weights": [
+        -0.1,
+        0.0
+      ],
+      "bias": 0.0
+    }
+  },
+  "xor_mlp": {
+    "accuracy": 1.0,
+    "predictions": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "epochs": 4000
+  },
+  "initializations": [
+    {
+      "initialization": "zero",
+      "final_loss": 0.6931471805599453,
+      "accuracy": 0.5,
+      "initial_gradient_norm": 0.0
+    },
+    {
+      "initialization": "random",
+      "final_loss": 0.6928996140765143,
+      "accuracy": 0.5,
+      "initial_gradient_norm": 0.002056989933302992
+    },
+    {
+      "initialization": "xavier",
+      "final_loss": 0.012909568936781505,
+      "accuracy": 1.0,
+      "initial_gradient_norm": 0.06239947320082215
+    },
+    {
+      "initialization": "he",
+      "final_loss": 0.011627162921912685,
+      "accuracy": 1.0,
+      "initial_gradient_norm": 0.15674723066303756
+    }
+  ],
+  "fashion_numpy": {
+    "train_samples": 10000,
+    "validation_samples": 2000,
+    "test_samples": 2000,
+    "test_accuracy": 0.7075,
+    "epochs": 12,
+    "dataset": "Fashion-MNIST via torchvision.datasets.FashionMNIST"
+  }
+}

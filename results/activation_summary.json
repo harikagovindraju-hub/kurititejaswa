@@ -1,0 +1,41 @@
+{
+  "mode": "full",
+  "derivatives": {
+    "Sigmoid": {
+      "derivative_min": 0.002466509291359931,
+      "derivative_max": 0.25,
+      "derivative_at_zero": 0.25
+    },
+    "Tanh": {
+      "derivative_min": 2.4576547405286142e-05,
+      "derivative_max": 1.0,
+      "derivative_at_zero": 1.0
+    },
+    "ReLU": {
+      "derivative_min": 0.0,
+      "derivative_max": 1.0,
+      "derivative_at_zero": 0.0
+    },
+    "Leaky ReLU": {
+      "derivative_min": 0.01,
+      "derivative_max": 1.0,
+      "derivative_at_zero": 1.0
+    },
+    "GELU": {
+      "derivative_min": -0.12889722412648716,
+      "derivative_max": 1.1288972241264872,
+      "derivative_at_zero": 0.5
+    },
+    "SiLU": {
+      "derivative_min": -0.09983930123052302,
+      "derivative_max": 1.099839301230523,
+      "derivative_at_zero": 0.5
+    }
+  },
+  "demonstrations": {
+    "sigmoid_derivative_at_8": 0.00033523767075636815,
+    "relu_derivative_at_minus_2": 0.0,
+    "leaky_relu_derivative_at_minus_2": 0.01,
+    "neuron_output": 0.09966799462495582
+  }
+}
